@@ -6,12 +6,10 @@
 
 ## Fakultet elektrotehnike i računarstva
 
-# Naziv projekta
+# CareFree
 
-CareFree
 Tim: TG07.1
 
-_Ime tima_
-G7
+Ime tima: G7
 
 Nastavnik: Vlado Sruk
