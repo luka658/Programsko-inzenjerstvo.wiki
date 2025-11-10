@@ -8,8 +8,17 @@
 
 # CareFree
 
-Tim: TG07.1
+### Tim: TG07.1
 
-Ime tima: G7
+### Ime tima: G7
 
-Nastavnik: Vlado Sruk
+### Nastavnik: Vlado Sruk
+
+### Članovi tima
+* Luka Bubnjević
+* Damjan Crnković
+* Renato Dolić
+* Ivan Draženović
+* Ivan Dražetić
+* Krešimir Kantolić
+* Niko Kalle Zirdum
