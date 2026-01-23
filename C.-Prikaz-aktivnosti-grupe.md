@@ -331,58 +331,58 @@ Svaka aktivnost je navedena u lijevom stupcu. Članovi tima su navedeni u zaglav
 
 | Aktivnost | Luka Bubnjević | Damjan Crnković | Renato Dolić | Ivan Draženović | Ivan Dražetić | Krešimir Kantolić | Niko Zirdum |
 |-----------|----------------|-----------------|--------------|-----------------|---------------|-------------------|-------------|
-| **Upravljanje projektom** | 25 | 2 | 2 | 2 | 3 | 2 | 2 |
-| **Opis projektnog zadatka** | 2 | 1 | 1 | 1 | 12 | 1 | 1 |
-| **Funkcionalni zahtjevi** | 3 | 2 | 2 | 2 | 15 | 2 | 2 |
-| **Opis pojedinih obrazaca** | 2 | 1 | 1 | 1 | 18 | 1 | 1 |
-| **Dijagram obrazaca** | 1 | 0 | 0 | 0 | 8 | 0 | 0 |
-| **Sekvencijski dijagrami** | 2 | 1 | 1 | 1 | 6 | 1 | 1 |
-| **Arhitektura i dizajn sustava** | 5 | 3 | 3 | 3 | 25 | 3 | 4 |
-| **Baza podataka** | 15 | 2 | 8 | 2 | 5 | 2 | 12 |
-| **Dijagram razreda** | 3 | 1 | 1 | 1 | 4 | 1 | 2 |
-| **Dijagram stanja** | 2 | 0 | 0 | 0 | 6 | 0 | 1 |
-| **Dijagram aktivnosti** | 2 | 0 | 0 | 0 | 5 | 0 | 1 |
-| **Dijagram komponenti** | 3 | 1 | 1 | 1 | 8 | 1 | 2 |
-| **Korištene tehnologije i alati** | 4 | 3 | 3 | 3 | 12 | 3 | 3 |
-| **Ispitivanje programskog rješenja** | 8 | 5 | 6 | 4 | 15 | 4 | 4 |
-| **Dijagram razmještaja** | 2 | 1 | 1 | 1 | 6 | 1 | 1 |
-| **Upute za puštanje u pogon** | 5 | 2 | 2 | 2 | 8 | 2 | 2 |
-| **Zaključak i budući rad** | 2 | 1 | 1 | 1 | 6 | 1 | 1 |
-| **Dokumentacija - ostalo** | 3 | 1 | 1 | 1 | 20 | 1 | 1 |
-| **Izrada backend strukture** | 20 | 0 | 15 | 0 | 0 | 0 | 12 |
-| **Django modeli i migracije** | 25 | 0 | 18 | 0 | 0 | 0 | 20 |
-| **REST API endpoints** | 35 | 0 | 25 | 0 | 0 | 0 | 15 |
-| **Autentifikacija (JWT, OAuth)** | 18 | 2 | 22 | 0 | 0 | 8 | 5 |
-| **AI chatbot integracija (OpenAI)** | 12 | 5 | 28 | 3 | 0 | 5 | 2 |
-| **Google Calendar integracija** | 8 | 0 | 3 | 0 | 0 | 6 | 25 |
-| **Email notifikacije (Gmail SMTP)** | 10 | 0 | 5 | 0 | 0 | 2 | 8 |
-| **Šifrirani dnevnik (Fernet)** | 5 | 0 | 2 | 0 | 0 | 0 | 18 |
-| **Appointment sistem (backend)** | 20 | 0 | 8 | 0 | 0 | 4 | 22 |
-| **Cloud storage (Cloudinary)** | 12 | 0 | 2 | 0 | 0 | 3 | 0 |
-| **Backend testovi** | 15 | 0 | 12 | 0 | 0 | 0 | 8 |
-| **Seeding skripte** | 8 | 0 | 2 | 0 | 0 | 0 | 4 |
-| **Backend bug fixes** | 20 | 0 | 18 | 0 | 0 | 2 | 12 |
-| **Deployment (Railway)** | 15 | 2 | 5 | 0 | 1 | 0 | 3 |
-| **Next.js i React setup** | 5 | 15 | 0 | 12 | 0 | 10 | 0 |
-| **UI komponente** | 3 | 35 | 0 | 28 | 0 | 25 | 0 |
-| **Forme (registracija, login)** | 2 | 25 | 0 | 15 | 0 | 20 | 0 |
-| **Search i pagination** | 0 | 30 | 0 | 22 | 0 | 8 | 0 |
-| **Profile stranice** | 0 | 28 | 0 | 18 | 0 | 22 | 0 |
-| **Caretaker profil stranica** | 0 | 12 | 0 | 25 | 0 | 15 | 0 |
-| **Kalendar view (frontend)** | 0 | 8 | 0 | 20 | 0 | 30 | 0 |
-| **AI chat sučelje** | 0 | 20 | 0 | 12 | 0 | 18 | 0 |
-| **Dnevnik page** | 0 | 15 | 0 | 22 | 0 | 8 | 0 |
-| **CSS i styling** | 0 | 25 | 0 | 20 | 0 | 15 | 0 |
-| **Responzivni dizajn** | 0 | 18 | 0 | 15 | 0 | 12 | 0 |
-| **Token refreshanje** | 0 | 15 | 8 | 0 | 0 | 2 | 0 |
-| **Frontend testovi** | 8 | 10 | 0 | 8 | 0 | 6 | 0 |
-| **Frontend bug fixes** | 5 | 22 | 0 | 20 | 0 | 18 | 0 |
-| **Deployment (Vercel)** | 10 | 8 | 0 | 2 | 1 | 2 | 0 |
-| **Git i GitHub workflow** | 15 | 5 | 5 | 5 | 8 | 5 | 5 |
-| **Code review** | 12 | 3 | 3 | 3 | 2 | 3 | 3 |
-| **Bug fixing i debugging** | 25 | 20 | 22 | 18 | 3 | 15 | 20 |
-| **Sastanci i komunikacija** | 20 | 18 | 18 | 18 | 18 | 18 | 18 |
-| **UKUPNO** | **435** | **343** | **270** | **305** | **229** | **265** | **238** |
+| **Upravljanje projektom** | 8 | 0 | 0 | 0 | 1 | 0 | 0 |
+| **Opis projektnog zadatka** | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
+| **Funkcionalni zahtjevi** | 0 | 0 | 0 | 0 | 8 | 0 | 0 |
+| **Opis pojedinih obrazaca** | 0 | 0 | 0 | 0 | 10 | 0 | 0 |
+| **Dijagram obrazaca** | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
+| **Sekvencijski dijagrami** | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| **Arhitektura i dizajn sustava** | 2 | 1 | 1 | 1 | 12 | 1 | 1 |
+| **Baza podataka** | 3 | 0 | 2 | 0 | 2 | 0 | 3 |
+| **Dijagram razreda** | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| **Dijagram stanja** | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| **Dijagram aktivnosti** | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| **Dijagram komponenti** | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
+| **Korištene tehnologije i alati** | 1 | 1 | 1 | 1 | 6 | 1 | 1 |
+| **Ispitivanje programskog rješenja** | 2 | 2 | 2 | 1 | 8 | 1 | 1 |
+| **Dijagram razmještaja** | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| **Upute za puštanje u pogon** | 2 | 0 | 0 | 0 | 4 | 0 | 0 |
+| **Zaključak i budući rad** | 1 | 0 | 0 | 0 | 3 | 0 | 0 |
+| **Dokumentacija - ostalo** | 1 | 0 | 0 | 0 | 8 | 0 | 0 |
+| **Izrada backend strukture** | 6 | 0 | 4 | 0 | 0 | 0 | 3 |
+| **Django modeli i migracije** | 8 | 0 | 5 | 0 | 0 | 0 | 6 |
+| **REST API endpoints** | 10 | 0 | 7 | 0 | 0 | 0 | 4 |
+| **Autentifikacija (JWT, OAuth)** | 5 | 0 | 8 | 0 | 0 | 2 | 1 |
+| **AI chatbot integracija (OpenAI)** | 3 | 1 | 12 | 0 | 0 | 1 | 0 |
+| **Google Calendar integracija** | 2 | 0 | 1 | 0 | 0 | 2 | 10 |
+| **Email notifikacije (Gmail SMTP)** | 3 | 0 | 1 | 0 | 0 | 0 | 2 |
+| **Šifrirani dnevnik (Fernet)** | 1 | 0 | 0 | 0 | 0 | 0 | 8 |
+| **Appointment sistem (backend)** | 5 | 0 | 2 | 0 | 0 | 1 | 7 |
+| **Cloud storage (Cloudinary)** | 4 | 0 | 0 | 0 | 0 | 1 | 0 |
+| **Backend testovi** | 4 | 0 | 3 | 0 | 0 | 0 | 2 |
+| **Seeding skripte** | 3 | 0 | 0 | 0 | 0 | 0 | 1 |
+| **Backend bug fixes** | 5 | 0 | 4 | 0 | 0 | 0 | 3 |
+| **Deployment (Railway)** | 5 | 0 | 1 | 0 | 0 | 0 | 1 |
+| **Next.js i React setup** | 1 | 5 | 0 | 4 | 0 | 3 | 0 |
+| **UI komponente** | 0 | 12 | 0 | 10 | 0 | 8 | 0 |
+| **Forme (registracija, login)** | 0 | 8 | 0 | 5 | 0 | 6 | 0 |
+| **Search i pagination** | 0 | 10 | 0 | 7 | 0 | 2 | 0 |
+| **Profile stranice** | 0 | 9 | 0 | 6 | 0 | 7 | 0 |
+| **Caretaker profil stranica** | 0 | 4 | 0 | 8 | 0 | 5 | 0 |
+| **Kalendar view (frontend)** | 0 | 3 | 0 | 6 | 0 | 10 | 0 |
+| **AI chat sučelje** | 0 | 6 | 0 | 4 | 0 | 5 | 0 |
+| **Dnevnik page** | 0 | 5 | 0 | 7 | 0 | 2 | 0 |
+| **CSS i styling** | 0 | 8 | 0 | 6 | 0 | 5 | 0 |
+| **Responzivni dizajn** | 0 | 6 | 0 | 5 | 0 | 4 | 0 |
+| **Token refreshanje** | 0 | 5 | 2 | 0 | 0 | 0 | 0 |
+| **Frontend testovi** | 2 | 3 | 0 | 2 | 0 | 2 | 0 |
+| **Frontend bug fixes** | 1 | 7 | 0 | 6 | 0 | 5 | 0 |
+| **Deployment (Vercel)** | 3 | 2 | 0 | 0 | 0 | 0 | 0 |
+| **Git i GitHub workflow** | 5 | 2 | 2 | 2 | 3 | 2 | 2 |
+| **Code review** | 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **Bug fixing i debugging** | 6 | 6 | 6 | 5 | 1 | 4 | 5 |
+| **Sastanci i komunikacija** | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
+| **UKUPNO** | **72** | **69** | **68** | **62** | **78** | **67** | **68** |
 
 ---
 
