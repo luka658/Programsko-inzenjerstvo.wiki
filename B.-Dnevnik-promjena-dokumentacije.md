@@ -16,8 +16,8 @@ Svaka promjena projekta/dokumentacije treba biti zabilježena u tablici.
 | 0.6 | Dodavanje footera | Ivan Dražetić | 12.11.2025. | Završeno |
 | 0.7 | Ažuriranje tehnologija za implementaciju i arhitekture sustava | Ivan Dražetić | 12.11.2025. | Završeno |
 | 0.8 | Ažuriranje footera i arhitekture sustava | Ivan Dražetić | 14.11.2025. | Završeno |
-| 0.9 | Djelomičan edit dokumentacije za bazu podataka | damjancrnkovic | 14.11.2025. | Završeno |
-| 0.10 | Detaljni opis baze podataka | damjancrnkovic | 14.11.2025. | Završeno |
+| 0.9 | Djelomičan edit dokumentacije za bazu podataka | Damjan Crnković | 14.11.2025. | Završeno |
+| 0.10 | Detaljni opis baze podataka | Damjan Crnković | 14.11.2025. | Završeno |
 | 0.11 | Iterativno ažuriranje specifikacije zahtjeva sustava | Ivan Dražetić | 14.11.2025. | Završeno |
 | 0.12 | Ažuriranje analize zahtjeva i opisa projektnog zadatka | Ivan Dražetić | 14.11.2025. | Završeno |
 | 0.13 | Finalizacija specifikacije zahtjeva sustava | Ivan Dražetić | 15.11.2025. | Završeno |
