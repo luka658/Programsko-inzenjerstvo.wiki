@@ -14,6 +14,10 @@
 
 ### Nastavnik: Vlado Sruk
 
+### Asistent: Saša Kendjel
+
+### Nastavnik: Fran Galić
+
 ### Članovi tima
 * Luka Bubnjević
 * Damjan Crnković
